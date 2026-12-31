@@ -1,5 +1,6 @@
 {
-  "cssTheme": "Kami Reader",
-  "theme": "obsidian",
-  "showRibbon": true
+  "cssTheme": "Golden Topaz",
+  "theme": "moonstone",
+  "showRibbon": true,
+  "accentColor": "#f5f05c"
 }
